@@ -11,6 +11,7 @@ All notable changes to this project will be documented in this file.
 - Provider conversion helper that returns structured evidence and warnings alongside the converted `EvalResult`.
 
 ### Changed
+- **Breaking:** requires Node.js 22.15 or newer. The OpenTelemetry JS SDK 3.x line (`@opentelemetry/sdk-node` 0.301, `@opentelemetry/auto-instrumentations-node` 0.83, `@opentelemetry/api` 1.10) no longer supports Node 18 or 20, both of which are end-of-life.
 - Emit Eval2Otel contract/evidence attributes on spans, including redaction, truncation, warning, and dropped-event counters.
 - Harden npm publishing with package smoke validation and provenance publishing.
 
