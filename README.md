@@ -30,7 +30,7 @@ npm install eval2otel
 
 Requirements:
 
-- Node.js 16+
+- Node.js 22.15+
 - TypeScript 5+ for TypeScript projects
 - An OpenTelemetry collector or SDK if you want to export telemetry immediately
 
@@ -467,7 +467,7 @@ PYTHONPATH=python python3 -m unittest discover -s python/tests
 ```
 
 The CI matrix runs lint, build, type-check, coverage, and package dry-run on
-Node 18, 20, and 22.
+Node 22 and 24.
 
 ## Examples
 
